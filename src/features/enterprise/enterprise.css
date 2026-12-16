@@ -1,0 +1,136 @@
+.enterprise {
+  margin-top: 24px;
+  min-width: 0;
+}
+.enterprise header,
+.enterprise nav,
+.enterprise-flags {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.enterprise header {
+  justify-content: space-between;
+}
+.enterprise h2 {
+  font-size: 24px;
+  letter-spacing: -0.04em;
+  font-weight: 550;
+}
+.enterprise h3 {
+  margin: 20px 0 8px;
+  font-size: 18px;
+  font-weight: 550;
+}
+.enterprise p,
+.enterprise label,
+.enterprise button,
+.enterprise summary,
+.enterprise output {
+  font-size: 13px;
+}
+.enterprise p {
+  color: var(--text-secondary);
+  margin: 8px 0;
+}
+.enterprise nav {
+  margin-top: 16px;
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: 10px;
+  gap: 4px;
+}
+.enterprise button,
+.enterprise select,
+.enterprise input:not([type="checkbox"]) {
+  border: 1px solid var(--border-subtle);
+  border-radius: 7px;
+  background: var(--surface-primary);
+  padding: 7px 10px;
+  color: var(--text-primary);
+  max-width: 100%;
+}
+.enterprise button {
+  margin: 3px;
+}
+.enterprise button:hover,
+.enterprise button[aria-pressed="true"] {
+  background: var(--surface-alt);
+  border-color: var(--green);
+}
+.enterprise label {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  margin: 6px;
+  flex-wrap: wrap;
+}
+.enterprise-flags {
+  gap: 4px;
+}
+.enterprise article,
+.enterprise details {
+  padding: 12px 0;
+  border-top: 1px solid var(--border-subtle);
+}
+.enterprise code,
+.enterprise output {
+  display: block;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+.enterprise output:not(:empty) {
+  background: var(--surface-alt);
+  border-radius: 8px;
+  padding: 10px;
+  margin-top: 12px;
+}
+.enterprise fieldset {
+  min-width: 0;
+}
+.enterprise button:disabled {
+  opacity: 0.55;
+}
+.enterprise summary {
+  cursor: pointer;
+}
+
+.enterprise textarea {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  background: var(--surface-primary);
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+  border-radius: 7px;
+  padding: 10px;
+  font: 13px/1.5 monospace;
+}
+.enterprise label:has(textarea) {
+  display: block;
+}
+.enterprise pre,
+.enterprise code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.enterprise ins {
+  text-decoration: underline;
+}
+.enterprise a {
+  text-decoration: underline;
+}
+
+/* Keep long model identifiers inside the existing cards and dialogs. */
+.enterprise label:has(select) {
+  max-width: calc(100% - 12px);
+  min-width: 0;
+}
+.enterprise label select {
+  min-width: 0;
+  text-overflow: ellipsis;
+}
+.enterprise article,
+.enterprise output {
+  overflow-wrap: anywhere;
+}
